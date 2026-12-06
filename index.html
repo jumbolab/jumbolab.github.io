@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ice Scramble Tycoon by Jumbo Lab</title>
+<meta name="description" content="Ice Scramble Tycoon: run a Pinoy street food cart. Sell ice scramble, fishball and taho, and grow from a kariton to a food truck. A pixel art tycoon game for Android by Jumbo Lab.">
+<link rel="icon" href="icon.png">
+<style>
+  :root {
+    --bg: #1a1c33; --panel: #23264a; --text: #fcf2d6; --dim: #c4bfd6;
+    --gold: #f5c23d; --pink: #eb6b99; --teal: #2a9fa8;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+    font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  img { image-rendering: pixelated; max-width: 100%; display: block; }
+  main { max-width: 960px; margin: 0 auto; padding: 32px 16px 24px; }
+  header { display: flex; gap: 20px; align-items: center; flex-wrap: wrap; }
+  header img { width: 112px; height: 112px; border-radius: 22px; border: 4px solid var(--gold); }
+  h1 { margin: 0; font-size: 2.1rem; line-height: 1.15; color: var(--gold); letter-spacing: 0.02em; }
+  .by { margin: 4px 0 0; color: var(--dim); }
+  .tagline { font-size: 1.15rem; margin: 24px 0; max-width: 680px; }
+  .play { display: inline-block; background: var(--pink); color: #fff; text-decoration: none;
+    font-weight: 700; padding: 14px 26px; border-radius: 12px; border: 3px solid var(--gold);
+    font-size: 1.05rem; }
+  .play:hover { filter: brightness(1.08); }
+  .feature { margin: 32px 0; border: 4px solid var(--gold); border-radius: 8px; width: 100%; }
+  .shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 24px 0 8px; }
+  .shots img { border-radius: 8px; border: 3px solid var(--panel); width: 100%; }
+  h2 { color: var(--gold); font-size: 1.3rem; margin: 36px 0 8px; }
+  ul { padding-left: 1.2em; margin: 0; }
+  li { margin: 4px 0; }
+  .panel { background: var(--panel); border-radius: 12px; padding: 20px 22px; margin-top: 12px; }
+  footer { max-width: 960px; margin: 0 auto; padding: 24px 16px 40px; color: var(--dim);
+    border-top: 2px solid var(--panel); display: flex; gap: 8px 24px; flex-wrap: wrap; }
+  a { color: var(--gold); }
+  @media (max-width: 560px) {
+    h1 { font-size: 1.6rem; }
+    header img { width: 84px; height: 84px; }
+    .shots { grid-template-columns: repeat(3, 1fr); gap: 6px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="icon.png" alt="Ice Scramble Tycoon icon: a pink food cart">
+    <div>
+      <h1>Ice Scramble Tycoon</h1>
+      <p class="by">A game by Jumbo Lab</p>
+    </div>
+  </header>
+
+  <p class="tagline">Run your own Pinoy street food cart! Sell ice scramble, fishball and taho, read the weather,
+    find the best spot, and grow from an old kariton to a jeepney food truck.</p>
+
+  <a class="play" href="https://play.google.com/store/apps/details?id=com.jumbolab.icescrambletycoon">Get it on Google Play</a>
+
+  <img class="feature" src="feature.png" alt="Ice Scramble Tycoon: a pixel art food cart on a Filipino street">
+
+  <div class="shots">
+    <img src="shot-street.png" alt="Customers lining up at the ice scramble cart">
+    <img src="shot-baywalk.png" alt="Selling at the baywalk">
+    <img src="shot-report.png" alt="The end-of-day report with profit">
+  </div>
+
+  <h2>What you do</h2>
+  <div class="panel">
+    <ul>
+      <li>Buy stock at the palengke, set your recipe and prices, and choose where to park.</li>
+      <li>Sell 12 Filipino street foods at 6 spots, from the school gate to the baywalk.</li>
+      <li>Hot days sell ice scramble, rainy days sell fried food. Watch for paydays and fiestas.</li>
+      <li>Upgrade your cart and hire helpers. Climb the leaderboards on Google Play Games.</li>
+      <li>Plays offline. No account needed. Ads are optional rewards only.</li>
+    </ul>
+  </div>
+</main>
+<footer>
+  <span>© 2026 Jumbo Lab</span>
+  <a href="privacy.html">Privacy policy</a>
+  <a href="mailto:jumbolabgames@gmail.com">jumbolabgames@gmail.com</a>
+</footer>
+</body>
+</html>
